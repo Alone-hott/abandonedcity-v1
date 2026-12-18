@@ -50,7 +50,7 @@ final class WorldPlan {
             edges.add(edge(ws, ci, cj, true));
             edges.add(edge(ws, ci, cj - 1, false));
             edges.add(edge(ws, ci, cj, false));
-            return new ChunkPlan(city(ws, ci, cj), edges);
+            return new ChunkPlan(WorldPlan.city(ws, ci, cj), edges);
         }
     }
 
