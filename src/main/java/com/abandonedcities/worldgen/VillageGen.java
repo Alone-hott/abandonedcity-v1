@@ -126,7 +126,8 @@ final class VillageGen {
         if (ground.is(BlockTags.DIRT) || ground.is(BlockTags.SAND)) {
             Util.set(level, p, x, y, z, pathBlock(Rng.d(v.seed(), x, z, 54)));
             p.set(x, y + 1, z);
-            if (level.getBlockState(p).is(BlockTags.REPLACEABLE_PLANTS)) level.setBlock(p, Util.AIR, 2);
+            BlockState up = level.getBlockState(p);
+if (up.is(Blocks.GRASS) || up.is(Blocks.FERN) || up.is(Blocks.TALL_GRASS) || up.is(BlockTags.FLOWERS)) level.setBlock(p, Util.AIR, 2);
         }
     }
 }
